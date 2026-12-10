@@ -1,11 +1,4 @@
----
-name: gen-skill-evaluate
-description: 使用 NVIDIA SkillEvaluator 评测 Agent Skill。用于静态质量评分、检查 skill 内或多个 skill 间的语义重叠，或在沙箱中对照 Agent 启用 skill 前后的任务表现。
----
-
-# Gen Skill Evaluate
-
-套件修订 `2026-11-17.2`（与 `gen-skill` 配套，也可独立调用）。
+# NVIDIA SkillEvaluator
 
 ## 选择评测
 
