@@ -1,15 +1,15 @@
 username: lxy12306
-updatedAt: 2026-12-18T07:10:09.769Z
+updatedAt: 2026-12-18T07:15:05.794Z
 skills:
   show-me:
     count: 3
     lastUsed: 2026-10-25T08:35:57.630Z
 interventions:
-  sessions: 13
+  sessions: 14
   interrupt: 4
   toolReject: 0
   correction: 2
-prompts: 23
+prompts: 24
 tokens:
   input: 0
   output: 0
@@ -58,11 +58,11 @@ daily:
     cacheEligibleInputTokens: 0
 attended:
   interventions:
-    sessions: 4
+    sessions: 5
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 2
+  prompts: 3
   tokens:
     input: 0
     output: 0
